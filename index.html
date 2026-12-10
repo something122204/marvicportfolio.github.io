@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marvic John Paglinawan | Portfolio</title>
+  <meta name="description" content="Portfolio of Marvic John Paglinawan, a 3rd-year BS Computer Science student and businessman.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a class="logo" href="#top">Marvic John Paglinawan<span>.</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <h1>Hi, I'm Marvic John Paglinawan.</h1>
+        <p>I'm a 3rd-year BS Computer Science student and businessman.</p>
+        <div class="actions">
+          <a class="btn ghost" href="#contact">Contact me</a>
+        </div>
+      </div>
+
+      <div class="board-wrap">
+        <div class="board">
+          <button class="profile-card" type="button" aria-label="View larger profile picture" aria-haspopup="dialog">
+            <img src="profile.jpg" alt="Portrait of Marvic John Paglinawan">
+          </button>
+          <div class="sticker s-orange" style="--x:6;--y:8;--r:-8deg">HTML</div>
+          <div class="sticker s-navy" style="--x:52;--y:6;--r:6deg">CSS</div>
+          <div class="sticker s-yellow" style="--x:30;--y:30;--r:-3deg">JavaScript</div>
+          <div class="sticker s-blue" style="--x:5;--y:55;--r:7deg">Business man</div>
+          <div class="sticker s-white" style="--x:28;--y:68;--r:-10deg">BSCS, 3rd year</div>
+          <div class="sticker s-orange" style="--x:8;--y:82;--r:3deg">Photo editor</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About and skills</h2>
+      <div class="about">
+        <p class="lead">Hi, I'm Marvic John R. Paglinawan, a 3rd-year Bachelor of Science in Computer Science student. I enjoy exploring technology. I'm currently holding a small business, and I want to broaden my skills and knowledge, sharpen my skills, and prove my value. I'm also open to internship opportunities.</p>
+        <div>
+          <p class="hint">Pick a skill to see how I use it.</p>
+          <div class="chips" role="group" aria-label="Skills">
+            <button class="chip" aria-pressed="true" data-note="I structure pages with clear sections, headings and forms, like the one you're reading.">HTML</button>
+            <button class="chip" aria-pressed="false" data-note="I lay out responsive pages and add motion. The hero board and page are styled by hand.">CSS</button>
+            <button class="chip" aria-pressed="false" data-note="I make pages respond with filtering, searching and other useful interactions, all without a framework.">JavaScript</button>
+            <button class="chip" aria-pressed="false" data-note="I adjust quickly to new tools, challenges and working environments.">Highly adaptable</button>
+            <button class="chip" aria-pressed="false" data-note="I learn new skills quickly and apply new knowledge in practical projects.">Fast learner</button>
+            <button class="chip" aria-pressed="false" data-note="I edit photos to create clear, polished and visually engaging designs.">Photo Editor</button>
+          </div>
+          <p class="note" id="skill-note" aria-live="polite">I structure pages with clear sections, headings and forms, like the one you're reading.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education timeline</h2>
+      <ol class="timeline">
+        <li><h3>Elementary</h3><p>Marycris Elementary School</p></li>
+        <li><h3>High School</h3><p>Louis Y. Ferrer Jr. High School</p></li>
+        <li><h3>Senior High</h3><p>Asian Institute of Science and Technology</p></li>
+        <li class="now"><h3>College</h3><p>Asian Institute of Science and Technology - 3rd year</p></li>
+      </ol>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Let's talk</h2>
+      <p>Have an internship, project, or business proposal in mind? I'd like to hear about it.</p>
+      <div class="actions">
+        <a class="btn light" id="github" target="_blank" rel="noopener">Visit my Facebook Page</a>
+        <a class="btn light" id="linkedin" target="_blank" rel="noopener" hidden>Visit my LinkedIn</a>
+        <button class="btn outline" id="copy" hidden>Copy my email</button>
+      </div>
+      <form id="form" hidden>
+        <label>Your name<input name="name" required></label>
+        <label>Message<textarea name="message" rows="4" required></textarea></label>
+        <button class="btn light">Open in email app</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="footer-logo" href="#top">Marvic John Paglinawan<span>.</span></a>
+        <p>BS Computer Science student and businessman, open to internships and project opportunities.</p>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Socials</h3>
+        <a href="#" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V5h-3c-3.3 0-5 1.9-5 5v2H6v3h3v5h3v-5h3l1-3h-4v-2c0-1.3.7-2 2-2z"/></svg>
+          <span>Facebook</span>
+        </a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm5-3.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg>
+          <span>Instagram</span>
+        </a>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h3>Explore</h3>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Marvic John Paglinawan</p>
+    </div>
+  </footer>
+  <dialog class="profile-dialog" id="profile-dialog" aria-label="Profile picture">
+    <button class="profile-dialog-close" type="button" aria-label="Close profile picture">&times;</button>
+    <img src="profile.jpg" alt="Large portrait of Marvic John Paglinawan">
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
